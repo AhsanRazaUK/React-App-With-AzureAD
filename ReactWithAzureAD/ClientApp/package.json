@@ -21,7 +21,7 @@
     "react-dom": "^16.9.0",
     "react-router-bootstrap": "^0.24.4",
     "react-router-dom": "^4.2.2",
-    "react-scripts": "3.1.1",
+    "react-scripts": "5.0.1",
     "reactstrap": "^6.3.0",
     "rimraf": "^2.6.2"
   },
@@ -29,7 +29,7 @@
     "ajv": "^6.0.0",
     "babel-eslint": "10.0.2",
     "cross-env": "^5.2.0",
-    "eslint": "^6.1.0",
+    "eslint": "^9.39.1",
     "eslint-config-react-app": "^2.1.0",
     "eslint-plugin-flowtype": "^2.50.3",
     "eslint-plugin-import": "^2.14.0",
